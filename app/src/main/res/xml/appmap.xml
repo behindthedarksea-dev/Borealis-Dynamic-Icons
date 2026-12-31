@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appmap>
+    <item class="com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="ic_youtube" />
+    <item class="com.google.android.apps.chrome.Main" name="ic_chrome" />
+    <item class="com.google.android.gm.ConversationListActivityGmail" name="ic_gmail" />
+    <item class="com.google.android.maps.MapsActivity" name="ic_maps" />
+    <item class="com.google.android.finsky.activities.MainActivity" name="ic_play_store" />
+    <item class="com.google.android.apps.photos.home.HomeActivity" name="ic_photos" />
+    <item class="com.whatsapp.Main" name="ic_whatsapp" />
+    <item class="com.facebook.katana.LoginActivity" name="ic_facebook" />
+    <item class="com.instagram.android.activity.MainTabActivity" name="ic_instagram" />
+    <item class="com.ss.android.ugc.aweme.main.MainActivity" name="ic_tiktok" />
+    <item class="com.spotify.music.MainActivity" name="ic_spotify" />
+    <item class="com.android.calendar.AllInOneActivity" name="ic_calendar" />
+    <item class="com.android.deskclock.DeskClock" name="ic_clock" />
+    <item class="com.android.contacts.activities.PeopleActivity" name="ic_contacts" />
+    <item class="com.google.android.apps.messaging.ui.ConversationListActivity" name="ic_messages" />
+    <item class="com.android.settings.Settings" name="ic_settings" />
+    <item class="com.android.calculator2.Calculator" name="ic_calculator" />
+    <item class="com.google.android.keep.activities.BrowseActivity" name="ic_keep" />
+    <item class="com.android.documentsui.files.FilesActivity" name="ic_files" />
+    <item class="com.google.android.dialer.main.impl.MainActivity" name="ic_phone" />
+    <item class="com.behindthedarksea.borealis.MainActivity" name="ic_borealis" />
+</appmap>
