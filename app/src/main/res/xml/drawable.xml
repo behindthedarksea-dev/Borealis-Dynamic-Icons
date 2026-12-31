@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <version>1</version>
+    <category title="Borealis Icons" />
     <item drawable="ic_youtube" />
     <item drawable="ic_chrome" />
     <item drawable="ic_gmail" />
