@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+        android:name=".applications.BorealisApplication"
         android:allowBackup="false"
-        android:label="Borealis Dynamic Icons"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:label="@string/app_name"
+        android:theme="@style/CandyBar.Theme.App.DayNight"
         android:icon="@drawable/ic_borealis">
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="uiMode|orientation|keyboardHidden|screenSize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -17,12 +20,12 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <intent-filter>
-                <action android:name="org.adw.ActivityStarter.THEMES" />
+                <action android:name="org.adw.launcher.THEMES" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <intent-filter>
                 <action android:name="com.novalauncher.THEME" />
-                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="com.novalauncher.category.CUSTOM_ICON_PICKER" />
             </intent-filter>
         </activity>
     </application>
