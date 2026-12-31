@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dashboard_launchers">
+        <item>smart</item>
+        <item>nova</item>
+        <item>lawnchair</item>
+        <item>hyperion</item>
+        <item>pixel</item>
+        <item>action</item>
+        <item>adw</item>
+        <item>apex</item>
+        <item>microsoft</item>
+    </string-array>
+</resources>
