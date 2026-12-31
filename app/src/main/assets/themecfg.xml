@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<theme>
+    <version>1</version>
+    <pkgName>com.behindthedarksea.borealis</pkgName>
+    <themeName>Borealis Dynamic Icons</themeName>
+    <themeInfo>Borealis icon pack</themeInfo>
+    <preview img1="ic_borealis" img2="ic_borealis" />
+</theme>
