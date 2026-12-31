@@ -3,4 +3,7 @@
     <color name="splashColor">#111A32</color>
     <color name="shortcutIconBackground">#26345B</color>
     <color name="shortcutIconForeground">#FFFFFF</color>
+    <color name="icon_bg">#E9EDFF</color>
+    <color name="icon_fg">#26345B</color>
+    <color name="icon_accent">#6679E8</color>
 </resources>
