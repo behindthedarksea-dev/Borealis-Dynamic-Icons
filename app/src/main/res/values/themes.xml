@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
+        <item name="cb_colorPrimary">#26345B</item>
+        <item name="cb_colorPrimaryDark">#111A32</item>
+        <item name="cb_colorAccent">#7895D8</item>
+        <item name="cb_navigationBar">#26345B</item>
+        <item name="cb_splashColor">#111A32</item>
+        <item name="cb_mainBackground">#F5F7FC</item>
+        <item name="cb_primaryText">#202943</item>
+        <item name="cb_secondaryText">#68738D</item>
+        <item name="cb_cardBackground">#FFFFFF</item>
+    </style>
+</resources>
