@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Borealis Dynamic Icons</string>
+    <string name="theme_title">Borealis Dynamic Icons</string>
+    <string name="theme_name">Borealis Dynamic Icons</string>
+    <string name="theme_author">Behind the Dark Sea</string>
+    <string name="developer_name">Behind the Dark Sea</string>
+    <string name="developerName">Behind the Dark Sea</string>
+    <string name="authorName">Behind the Dark Sea</string>
+    <string name="theme_description">Borealis icon pack with carefully crafted app icons.</string>
+    <string name="theme_info">Borealis Dynamic Icons</string>
+    <string name="theme_ad_msg">Borealis Dynamic Icons</string>
+    <string name="theme_feature">Borealis</string>
+    <string name="theme_preview1">ic_borealis</string>
+    <string name="theme_preview2">ic_borealis</string>
+    <string name="iconpack">com.behindthedarksea.borealis</string>
+</resources>
